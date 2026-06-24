@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="zh-Hant" original="ALLVERGE.SYSTEMPRIMITIVES/RESOURCES/RESOURCES.RESX" tool-id="MultilingualAppToolkit" product-name="n/a" product-version="n/a" build-num="n/a">
+    <header>
+      <tool tool-id="MultilingualAppToolkit" tool-name="Multilingual App Toolkit" tool-version="1.0.0.0" tool-company="Microsoft" />
+    </header>
+    <body>
+      <group id="ALLVERGE.SYSTEMPRIMITIVES/RESOURCES/RESOURCES.RESX" datatype="resx">
+        <trans-unit id="Arg_WrongType" translate="yes" xml:space="preserve">
+          <source>The value "{0}" isn't of type "{1}" and can't be used in this generic collection.</source>
+          <target state="new">The value "{0}" isn't of type "{1}" and can't be used in this generic collection.</target>
+        </trans-unit>
+        <trans-unit id="Collection_InsertItemKeyAlreadyExists" translate="yes" xml:space="preserve">
+          <source>Cannot insert item at key '{0}' as key already exists.</source>
+          <target state="new">Cannot insert item at key '{0}' as key already exists.</target>
+        </trans-unit>
+        <trans-unit id="Collection_RemoveItemAtIndexOutOfRange" translate="yes" xml:space="preserve">
+          <source>Cannot remove item at index '{0}' as it is out of range.</source>
+          <target state="new">Cannot remove item at index '{0}' as it is out of range.</target>
+        </trans-unit>
+        <trans-unit id="Collection_SetItemAtIndexOutOfRange" translate="yes" xml:space="preserve">
+          <source>Cannot set item at index '{0}' as it is out of range.</source>
+          <target state="new">Cannot set item at index '{0}' as it is out of range.</target>
+        </trans-unit>
+        <trans-unit id="CollectionReadOnly" translate="yes" xml:space="preserve">
+          <source>Collection is read-only.</source>
+          <target state="new">Collection is read-only.</target>
+        </trans-unit>
+        <trans-unit id="ExternalResources_Invalid_URI_Parameter" translate="yes" xml:space="preserve">
+          <source>Parameter value '{0}' is an invalid URI.</source>
+          <target state="new">Parameter value '{0}' is an invalid URI.</target>
+        </trans-unit>
+        <trans-unit id="LockTimeoutExceptionMessage" translate="yes" xml:space="preserve">
+          <source>Cannot claim lock within the allotted timeout of {0}. The time allotted to this operation may have been a portion of a longer timeout.</source>
+          <target state="new">Cannot claim lock within the allotted timeout of {0}. The time allotted to this operation may have been a portion of a longer timeout.</target>
+        </trans-unit>
+        <trans-unit id="Object_Member_IsReadOnly" translate="yes" xml:space="preserve">
+          <source>{0}::{1} is readonly.</source>
+          <target state="new">{0}::{1} is readonly.</target>
+        </trans-unit>
+        <trans-unit id="TimeoutMustBeNonNegative" translate="yes" xml:space="preserve">
+          <source>Argument {0} must be a non-negative timeout value. Provided value was {1}.</source>
+          <target state="new">Argument {0} must be a non-negative timeout value. Provided value was {1}.</target>
+        </trans-unit>
+        <trans-unit id="TimeoutMustBePositive" translate="yes" xml:space="preserve">
+          <source>Argument {0} must be a positive timeout value. Provided value was {1}.</source>
+          <target state="new">Argument {0} must be a positive timeout value. Provided value was {1}.</target>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

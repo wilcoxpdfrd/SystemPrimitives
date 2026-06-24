@@ -1,0 +1,16 @@
+.vs
+
+*.obj
+*.tmp
+*.log
+*.vspscc
+*.vssscc
+*.pidb
+*.svclog
+*.scc
+*.tmp
+*.log
+*.svclog
+**/bin
+**/obj
+nupkgs
