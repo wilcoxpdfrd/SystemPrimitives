@@ -11,6 +11,19 @@ namespace AllVerge.SystemPrimitives.Collections
     public static class CollectionExtensions
     {
         /// <summary>
+        /// Returns the string that results from concatenting the items in the <paramref name="collection"/>, 
+        /// using the given <paramref name="separator"/>.
+        /// </summary>
+        /// <typeparam name="T"></typeparam>
+        /// <param name="collection"></param>
+        /// <param name="separator"></param>
+        /// <returns></returns>
+        public static String ToString<T>(this IEnumerable<T> collection, String separator)
+        {
+            return String.Join(separator, collection.Select(i => i.ToString()).ToArray());
+        }
+
+        /// <summary>
         /// Concatenates <paramref name="item"/> with <paramref name="items"/>, all of type <typeparamref name="T"/>, 
         /// and returns an array.
         /// </summary>
